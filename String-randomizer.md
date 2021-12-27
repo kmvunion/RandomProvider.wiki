@@ -1,3 +1,5 @@
+[Home](/)
+
 ## Description
 
 ### Set up the length of the generated string?
