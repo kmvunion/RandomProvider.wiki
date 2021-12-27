@@ -9,8 +9,12 @@ Complete documentation will be available in version 1.1.0.
 ## Documentation
 
 ### How to start?
-At first, you have to configure your random provider. For this, you need to create a randomizer builder and set up a configuration for it. The minimal setup contains at least two configuration options:
-- Length of the generated string.
-- The template of symbols is used for generating random values. 
+At first, you have to install the NuGet package **KMVUnion.RandomProvider** into your application. 
+
+`
+Install-Package KMVUnion.RandomProvider
+` 
+
+As soon as you have installed the package in your project you are available to use features of the Random provider. How to configure the particular randomizer type you can find in the appropriate part of Contents
 
 
