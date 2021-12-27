@@ -1,1 +1,2 @@
-# Released versions
+## Releases
+## 1.1.0
