@@ -3,8 +3,8 @@ The lightweight package allows generating random strings for your project based 
 Complete documentation will be available in version 1.1.0.
 
 ## Contents
-* [String randomizer](kmvunion/RandomProvider/wiki/String-randomizer)
-* [Versions](kmvunion/RandomProvider/wiki/Versions)
+* [String randomizer](/kmvunion/RandomProvider/wiki/String-randomizer)
+* [Versions](/kmvunion/RandomProvider/wiki/Versions)
 
 ## Documentation
 
