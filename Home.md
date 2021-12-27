@@ -4,6 +4,7 @@ Complete documentation will be available in version 1.1.0.
 
 ## Contents
 * [String randomizer](https://github.com/kmvunion/RandomProvider/wiki/String-randomizer)
+* [Versions](https://github.com/kmvunion/RandomProvider/wiki/Versions)
 
 ## Documentation
 
