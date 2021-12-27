@@ -99,7 +99,7 @@ var randomizer = new StringRandomizerBuilder()
     .Build();
 ```
 
-### How to generate random value?
+### Generating random value?
 > Randomizer configuration must be provided at first!
 
 Use method **GetValue()** method for getting random of string value.
@@ -113,7 +113,7 @@ Use method **GetValue()** method for getting random of string value.
     var value = randomizer.GetValue();
 ```
 
-### How to generate a collection of random values?
+### Generating a collection of random values?
 > Randomizer configuration must be provided at first!
 
 Use method **GetValues(int count)** for generating collection of random of string values.
