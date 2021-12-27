@@ -15,6 +15,6 @@ At first, you have to install the NuGet package **KMVUnion.RandomProvider** into
 Install-Package KMVUnion.RandomProvider
 ` 
 
-As soon as you have installed the package in your project you are available to use features of the Random provider. How to configure the particular randomizer type you can find in the appropriate part of Contents
+As soon as you have installed the package in your project you are available to use features of the Random provider. How to configure the particular randomizer type you can find in the appropriate part of [Contents](/kmvunion/RandomProvider/wiki#contents)
 
 
