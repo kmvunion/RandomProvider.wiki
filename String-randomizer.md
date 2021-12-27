@@ -1,4 +1,4 @@
-[Home](/)
+[Home](/kmvunion/RandomProvider/wiki/)
 
 ## Description
 
