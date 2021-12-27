@@ -9,3 +9,5 @@ At first, you have to configure your random provider. For this, you need to crea
 - Length of the generated string.
 - The template of symbols is used for generating random values. 
 
+## Table of contents
+* [String randomizer](https://github.com/kmvunion/RandomProvider/wiki/String-randomizer)
